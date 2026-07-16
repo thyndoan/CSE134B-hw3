@@ -4,8 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="A short guide to cheese" />
-    <link rel="icon" type="image/x-icon" hre="url" />
+    <link rel="icon" type="image/x-icon" href="/cheese.png" />
     <title>Cheese Guide</title>
+    <link rel="stylesheet" href="cheese.css" />
   </head>
   <body>
     <header>
@@ -91,37 +92,42 @@
           <form>
             <fieldset>
               <legend>Which of these have you tasted?</legend>
-              <p>
-                <input type="checkbox" id="brie" name="tasted" value="Brie" />
-                <label for="brie">Brie</label>
-              </p>
-              <p>
+
+              <label for="brie">
+                <input
+                  type="checkbox"
+                  id="brie"
+                  name="tasted"
+                  value="Brie"
+                />Brie
+              </label>
+
+              <label for="roquefort">
                 <input
                   type="checkbox"
                   id="roquefort"
                   name="tasted"
                   value="Roquefort"
-                />
-                <label for="roquefort">Roquefort</label>
-              </p>
-              <p>
+                />Roquefort</label
+              >
+              <label for="aged-gouda">
                 <input
                   type="checkbox"
                   id="aged-gouda"
                   name="tasted"
                   value="aged-gouda"
-                />
-                <label for="aged-gouda">Aged Gouda</label>
-              </p>
+                />Aged Gouda</label
+              >
             </fieldset>
             <div>
-              <label for="favorite-cheese">Tell us your favorite cheese</label>
-              <input
-                type="text"
-                id="favorite-cheese"
-                name="favorite-cheese"
-                placeholder="e.g. Comte"
-              />
+              <label for="favorite-cheese">
+                <input
+                  type="text"
+                  id="favorite-cheese"
+                  name="favorite-cheese"
+                  placeholder="e.g. Comte"
+                />Tell us your favorite cheese</label
+              >
               <button type="submit">Add it to the guide</button>
             </div>
           </form>
@@ -129,7 +135,7 @@
       </article>
     </main>
     <footer>
-      Copyright 2026 <a>The CSE Cheese Society</a>. Cheese responsibly.
+      Copyright 2026 <a href="#">The CSE Cheese Society</a>. Cheese responsibly.
     </footer>
   </body>
 </html>
