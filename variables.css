@@ -1,10 +1,7 @@
 /*vars*/
 :root {
-  --primary-color: #faf1e7;
-  --secondary-color: #9e6213;
-  --tertiary-color: #dda358;
-  --text-color: rgb(58, 53, 53);
+  --primary-color: #9e6213;
+  --secondary-color: #dda358;
   --font: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
-  --max-width: 800px;
   --gap: 1.5rem;
 }
