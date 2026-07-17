@@ -1,5 +1,8 @@
 /*Link to Netlify: https://imaginative-bonbon-dc6d48.netlify.app/*/
-
+/*Link is still preferred in production because it might slow down page rendering. 
+If we have link, the browser can downloading all the stylesheets at the same time,but if we do it this way, 
+the browser will download cheese.css first, then import, download the variables.css which will be slower
+*/
 @import url("variables.css");
 
 /*Global reset*/
@@ -11,9 +14,9 @@
 body {
   font-family: var(--font);
   font-style: italic;
-  color: var(--text-color);
+  color: rgb(58, 53, 53);
   line-height: 1.6;
-  background: var(--primary-color);
+  background: #faf1e7;
   padding: var(--gap) 0;
 }
 
@@ -21,7 +24,7 @@ header,
 main,
 footer {
   width: 80%;
-  max-width: var(--max-width);
+  max-width: 800px;
   margin: 0 auto;
 }
 
@@ -40,12 +43,12 @@ h2 {
 }
 
 p {
-  margin-top: 1.2rem;
+  margin-top: var(--gap);
 }
 
 /*Descendent combinator*/
 header p {
-  color: var(--secondary-color);
+  color: var(--primary-color);
 }
 
 /*Child combinator*/
@@ -59,7 +62,7 @@ section {
 
 /* Class selector*/
 .latin {
-  color: var(--secondary-color);
+  color: var(--primary-color);
 }
 
 /*1st attribute selectors*/
@@ -69,7 +72,7 @@ span[lang] {
 
 /*ID selector*/
 #warning {
-  border: 2px solid var(--secondary-color);
+  border: 2px solid var(--primary-color);
   background: cornsilk;
   font-weight: bold;
   padding: 1em;
@@ -81,19 +84,19 @@ dt::before {
 }
 
 dt {
-  color: var(--secondary-color);
+  color: var(--primary-color);
   font-weight: bold;
 }
 /*Adjacent sibling combinator*/
 dt + dd {
-  margin-inline-start: 1.4em;
-  border-left: 1px solid var(--secondary-color);
+  margin-inline-start: var(--gap);
+  border-left: 1px solid var(--primary-color);
   padding-left: 1em;
 }
 
 blockquote {
   background: bisque;
-  border-left: 5px solid var(--tertiary-color);
+  border-left: 5px solid var(--secondary-color);
   font-weight: bold;
   padding: 0.25rem 0;
   padding-inline-start: 1em;
@@ -103,25 +106,25 @@ blockquote {
 blockquote footer {
   font-size: 0.75em;
   font-weight: normal;
-  margin: 1.5em 0 0.5em 0;
+  margin: var(--gap) 0 0.5em 0;
 }
 
 /*2nd attribute selectors*/
 [type="text"] {
-  border: 1px solid var(--secondary-color);
+  border: 1px solid var(--primary-color);
   padding: 0.5rem;
 }
 
 /*State pseudo-classes*/
 a:hover {
-  color: var(--secondary-color);
+  color: var(--primary-color);
   text-decoration: underline;
 }
 
 a:focus,
 input:focus,
 button:focus {
-  outline: 1px solid var(--tertiary-color);
+  outline: 1px solid var(--secondary-color);
 }
 
 input[type="checkbox"]:checked + label {
@@ -136,4 +139,8 @@ section:last-of-type {
 body > footer {
   text-align: center;
   font-size: 0.9rem;
+}
+
+button {
+  font-family: var(--font);
 }
