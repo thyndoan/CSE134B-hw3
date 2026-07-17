@@ -1,0 +1,138 @@
+@import url("variables.css");
+
+/*Global reset*/
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font);
+  font-style: italic;
+  color: var(--text-color);
+  line-height: 1.6;
+  background: var(--primary-color);
+  padding: var(--gap) 0;
+}
+
+header,
+main,
+footer {
+  width: 80%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+hgroup {
+  margin-bottom: 2rem;
+}
+
+h1 {
+  font-size: 2.5rem;
+  color: #744412;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin-top: 2.4rem;
+}
+
+p {
+  margin-top: 1.2rem;
+}
+
+/*Descendent combinator*/
+header p {
+  color: var(--secondary-color);
+}
+
+/*Child combinator*/
+article > p {
+  font-size: 1.2em;
+}
+
+section {
+  margin-bottom: 3.5rem;
+}
+
+/* Class selector*/
+.latin {
+  color: var(--secondary-color);
+}
+
+/*1st attribute selectors*/
+span[lang] {
+  font-weight: lighter;
+}
+
+/*ID selector*/
+#warning {
+  border: 2px solid var(--secondary-color);
+  background: cornsilk;
+  font-weight: bold;
+  padding: 1em;
+}
+
+/*Generated content*/
+dt::before {
+  content: "\1F9C0";
+}
+
+dt {
+  color: var(--secondary-color);
+  font-weight: bold;
+}
+/*Adjacent sibling combinator*/
+dt + dd {
+  margin-inline-start: 1.4em;
+  border-left: 1px solid var(--secondary-color);
+  padding-left: 1em;
+}
+
+blockquote {
+  background: bisque;
+  border-left: 5px solid var(--secondary-color);
+  font-weight: bold;
+  padding: 0.25rem 0;
+  padding-inline-start: 1em;
+  margin-top: 1.2rem;
+}
+
+blockquote footer {
+  font-size: 0.75em;
+  font-weight: normal;
+  margin: 1.5em 0 0.5em 0;
+}
+
+/*2nd attribute selectors*/
+[type="text"] {
+  border: 1px solid var(--secondary-color);
+  padding: 0.5rem;
+}
+
+/*State pseudo-classes*/
+a:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+a:focus,
+input:focus,
+button:focus {
+  outline: 1px solid var(--secondary-color);
+}
+
+input[type="checkbox"]:checked + label {
+  color: var(--secondary-color);
+  font-weight: bold;
+}
+
+section:last-of-type {
+  margin-bottom: 1rem;
+}
+
+body > footer {
+  text-align: center;
+  font-size: 0.9rem;
+  border-top: 1px solid var(--color-primary);
+}
