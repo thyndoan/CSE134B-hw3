@@ -7,12 +7,19 @@
     <link rel="icon" type="image/x-icon" href="/cheese.png" />
     <title>Cheese Guide</title>
     <link rel="stylesheet" href="cheese.css" />
+    <!--Cascade in action. This internal style block overrides the font-weight
+    rule from cheese.css because this rule apply after the link stylesheet.
+    Since it's rule applied last, it wins.-->
+    <style>
+      span[lang] {
+        font-weight: bold;
+      }
+    </style>
   </head>
   <body>
     <header>
       <hgroup>
         <h1>A Short Guide to Cheese</h1>
-
         <p>
           by The CSE Cheese Society. Last updated
           <time datetime="2026-01">January 2026</time>.
@@ -44,7 +51,7 @@
         </section>
 
         <section>
-          <h2>Families of Cheese</h2>
+          <h2>Famous Families of Cheese</h2>
           <dl>
             <dt>Fresh</dt>
             <dd>
@@ -82,7 +89,7 @@
             best, distantly related to cheese. Read the label.
           </p>
           <blockquote>
-            <p>cheese is milk's leap toward immortality.</p>
+            <p><q>Cheese is milk's leap toward immortality.</q></p>
             <footer>-attributed to Clifton Fadiman</footer>
           </blockquote>
         </section>
@@ -93,41 +100,38 @@
             <fieldset>
               <legend>Which of these have you tasted?</legend>
 
-              <label for="brie">
-                <input
-                  type="checkbox"
-                  id="brie"
-                  name="tasted"
-                  value="Brie"
-                />Brie
-              </label>
-
-              <label for="roquefort">
+              <div>
+                <input type="checkbox" id="brie" name="tasted" value="Brie" />
+                <label for="brie"> Brie </label>
+              </div>
+              <div>
                 <input
                   type="checkbox"
                   id="roquefort"
                   name="tasted"
                   value="Roquefort"
-                />Roquefort</label
-              >
-              <label for="aged-gouda">
+                />
+                <label for="roquefort"> Roquefort</label>
+              </div>
+              <div>
                 <input
                   type="checkbox"
                   id="aged-gouda"
                   name="tasted"
                   value="aged-gouda"
-                />Aged Gouda</label
-              >
+                />
+                <label for="aged-gouda"> Aged Gouda</label>
+              </div>
             </fieldset>
             <div>
               <label for="favorite-cheese">
+                Tell us your favorite cheese:
                 <input
                   type="text"
                   id="favorite-cheese"
                   name="favorite-cheese"
                   placeholder="e.g. Comte"
-                />Tell us your favorite cheese</label
-              >
+              /></label>
               <button type="submit">Add it to the guide</button>
             </div>
           </form>
