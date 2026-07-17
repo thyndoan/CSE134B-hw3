@@ -93,7 +93,7 @@ dt + dd {
 
 blockquote {
   background: bisque;
-  border-left: 5px solid var(--secondary-color);
+  border-left: 5px solid var(--tertiary-color);
   font-weight: bold;
   padding: 0.25rem 0;
   padding-inline-start: 1em;
