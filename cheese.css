@@ -1,3 +1,5 @@
+/*Link to Netlify: https://imaginative-bonbon-dc6d48.netlify.app/*/
+
 @import url("variables.css");
 
 /*Global reset*/
@@ -112,14 +114,14 @@ blockquote footer {
 
 /*State pseudo-classes*/
 a:hover {
-  color: var(--color-primary);
+  color: var(--secondary-color);
   text-decoration: underline;
 }
 
 a:focus,
 input:focus,
 button:focus {
-  outline: 1px solid var(--secondary-color);
+  outline: 1px solid var(--tertiary-color);
 }
 
 input[type="checkbox"]:checked + label {
@@ -134,5 +136,4 @@ section:last-of-type {
 body > footer {
   text-align: center;
   font-size: 0.9rem;
-  border-top: 1px solid var(--color-primary);
 }
